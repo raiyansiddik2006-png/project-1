@@ -1,0 +1,8 @@
+{
+  "DashboardHeader": {
+    "Notifications": {
+      "title": "Notifications",
+      "label": { "all": "All", "unread": "Unread" }
+    }
+  }
+}

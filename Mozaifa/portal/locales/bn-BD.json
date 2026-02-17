@@ -1,0 +1,8 @@
+{
+  "DashboardHeader": {
+    "Notifications": {
+      "title": "নোটিফিকেশন",
+      "label": { "all": "সব", "unread": "পড়েননি" }
+    }
+  }
+}
